@@ -4,7 +4,9 @@
 
 **Efficient Gateway for Paperless Attendance** is a desktop kiosk system for a senior high school. Students tap an RFID card at the gate. The system logs the time, shows the student's photo on screen, and texts the parent within seconds that the child has arrived or left. Teachers print monthly attendance reports per section without touching a paper logbook.
 
-Built as a capstone project (S.Y. 2022–2023), deployed and demoed on real hardware.
+<p align="center"><img src="docs/tap-in.gif" alt="Student taps an RFID card and the kiosk shows their photo, section and time in" width="720"></p>
+
+Built as a capstone project (S.Y. 2022–2023). I kept developing it afterwards: an updated version I built was **still running at the school in November 2025**, in a dedicated kiosk enclosure.
 
 | | |
 |---|---|
@@ -46,6 +48,21 @@ The school tracked attendance with paper logbooks at the gate and in each classr
  └──────────────┘
 ```
 
+## Deployed at the school (2025)
+
+<table>
+<tr>
+<td width="50%"><img src="docs/kiosk-hardware.jpg" alt="EGP kiosk enclosure at the school entrance with Tap In and Tap Out labels"></td>
+<td width="50%"><img src="docs/card-tap.jpg" alt="Student ID card being tapped on the RFID reader"></td>
+</tr>
+<tr>
+<td>The gate kiosk: monitor in a branded enclosure, with separate Tap In and Tap Out readers.</td>
+<td>A student ID card tapped on the reader. The parent's phone gets the SMS a few seconds later.</td>
+</tr>
+</table>
+
+The 2025 version I built adds the enclosure and sends parent alerts through an SMS gateway. The code in this repository is the original 2023 capstone version.
+
 ## Features
 
 - **Two-gate tap in / tap out.** One reader per direction, so a single tap is enough. No mode switching.
@@ -60,8 +77,19 @@ The school tracked attendance with paper logbooks at the gate and in each classr
 
 ## Screenshots
 
-> _Add 3–4 images here: kiosk scan screen, admin student list, report preview, hardware setup photo._
-> A short clip from the demo video works well as a GIF at the top of this README.
+**Kiosk after a tap.** Photo, section and time in. The parent gets an SMS at the same moment.
+
+<img src="docs/scan-screen.png" alt="Kiosk scan screen with student card, school branding and announcement" width="800">
+
+**Admin panel: attendance log.** Every tap in and out, live from MySQL.
+
+<img src="docs/admin-log.png" alt="Admin panel log tab listing card IDs, names, sections and times" width="640">
+
+**Monthly report.** Crystal Report filtered by section and month, ready to print.
+
+<img src="docs/report.png" alt="Crystal Reports attendance report for one section and month" width="640">
+
+_Screens are from the 2023 demo, using the developer's own test card._
 
 ## Tech stack
 
