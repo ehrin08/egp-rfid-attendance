@@ -1,0 +1,13 @@
+# Visual Studio / .NET build output
+bin/
+obj/
+.vs/
+*.user
+*.suo
+packages/
+
+# Local secrets and real data
+*.env
+*.local.config
+real-data/
+*.bak
